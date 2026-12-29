@@ -1,12 +1,12 @@
 {
-  "price": 101320,
-  "date": "2026-12-28",
-  "change": 1960,
-  "changePercent": 1.97,
-  "priceLow": 101300,
-  "priceHigh": 101340,
+  "price": 99525,
+  "date": "2026-12-29",
+  "change": -1795,
+  "changePercent": -1.77,
+  "priceLow": 99350,
+  "priceHigh": 99700,
   "source": "长江有色金属网",
   "sourceUrl": "https://www.cjys.net/price",
   "unit": "元/吨",
-  "updatedAt": "2026-12-28T12:48:51.674847+08:00"
+  "updatedAt": "2026-12-29T13:56:05.628692+08:00"
 }
